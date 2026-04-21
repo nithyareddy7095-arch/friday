@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+openai
+python-dotenv
+pydantic
+send2trash
+pyautogui
+
+pyttsx3
+playwright   # optional; only if you plan to script web apps
